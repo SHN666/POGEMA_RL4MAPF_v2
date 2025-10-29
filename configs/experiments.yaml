@@ -1,0 +1,49 @@
+experiments:
+- name: baseline_b0
+  enable: []
+  disable: []
+  seeds:
+  - 0
+  - 1
+  - 2
+- name: ram_only
+  enable:
+  - RAM
+  disable: []
+  seeds:
+  - 0
+  - 1
+  - 2
+- name: caes_only
+  enable:
+  - CAES
+  disable: []
+  seeds:
+  - 0
+  - 1
+  - 2
+- name: erl_only
+  enable:
+  - ERL
+  disable: []
+  seeds:
+  - 0
+  - 1
+  - 2
+- name: mmp_only
+  enable:
+  - MMP
+  disable: []
+  seeds:
+  - 0
+  - 1
+  - 2
+- name: all_modules
+  enable:
+  - ALL
+  disable: []
+  seeds:
+  - 0
+  - 1
+  - 2
+base_config: configs/baseline_maddpg.yaml

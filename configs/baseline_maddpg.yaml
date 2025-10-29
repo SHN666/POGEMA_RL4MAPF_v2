@@ -1,0 +1,60 @@
+seed: 0
+env:
+  map_path: maps/base_82x66.yaml
+  task_path: tasks/base_30.yaml
+  num_agents: 30
+  episode_steps: 128
+  delta_t: 1.0
+  agent_radius: 0.5
+agents:
+  maddpg:
+    actor_lr: 0.0005
+    critic_lr: 0.001
+    gamma: 0.95
+    tau: 0.01
+    buffer_size: 5000
+    batch_size: 64
+    epsilon_start: 0.1
+    epsilon_final: 0.01
+    epsilon_decay_steps: 1000
+  q_learning:
+    lr: 0.1
+    gamma: 0.9
+    epsilon_start: 0.2
+    epsilon_final: 0.05
+    epsilon_decay_steps: 500
+ppe:
+  enable_ram: false
+  enable_caes: false
+  enable_erl: false
+  enable_mmp: false
+  ram:
+    monitored_cells:
+    - - 12
+      - 12
+    - - 28
+      - 18
+    - - 44
+      - 32
+    - - 60
+      - 40
+    reservation_horizon: 32
+    timeout_steps: 4
+  caes:
+    epsilon_min: 0.01
+    epsilon_max: 0.2
+    alpha: 0.4
+    beta: 0.6
+    kappa: 0.05
+  erl:
+    hidden_size: 128
+    lr: 0.0005
+    update_interval: 16
+  mmp:
+    lambda_turn: 0.02
+    lambda_stop: 0.05
+    velocity_threshold: 0.1
+output:
+  results_dir: results
+  logs_dir: logs
+  render: false

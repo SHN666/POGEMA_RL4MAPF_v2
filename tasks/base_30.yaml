@@ -1,0 +1,271 @@
+tasks:
+- id: 1
+  type: deliver
+  load:
+  - 4
+  - 8
+  unload:
+  - 70
+  - 8
+  priority: normal
+- id: 2
+  type: transport
+  load:
+  - 8
+  - 12
+  unload:
+  - 72
+  - 12
+  priority: rush
+- id: 3
+  type: relocate
+  load:
+  - 16
+  - 8
+  unload:
+  - 74
+  - 16
+  priority: normal
+- id: 4
+  type: deliver
+  load:
+  - 22
+  - 14
+  unload:
+  - 68
+  - 18
+  priority: rush
+- id: 5
+  type: transport
+  load:
+  - 31
+  - 8
+  unload:
+  - 66
+  - 22
+  priority: normal
+- id: 6
+  type: relocate
+  load:
+  - 36
+  - 12
+  unload:
+  - 63
+  - 22
+  priority: rush
+- id: 7
+  type: deliver
+  load:
+  - 42
+  - 16
+  unload:
+  - 58
+  - 20
+  priority: normal
+- id: 8
+  type: transport
+  load:
+  - 48
+  - 14
+  unload:
+  - 56
+  - 26
+  priority: rush
+- id: 9
+  type: relocate
+  load:
+  - 54
+  - 10
+  unload:
+  - 58
+  - 30
+  priority: normal
+- id: 10
+  type: deliver
+  load:
+  - 58
+  - 6
+  unload:
+  - 68
+  - 30
+  priority: rush
+- id: 11
+  type: transport
+  load:
+  - 8
+  - 24
+  unload:
+  - 72
+  - 36
+  priority: normal
+- id: 12
+  type: relocate
+  load:
+  - 16
+  - 28
+  unload:
+  - 70
+  - 40
+  priority: rush
+- id: 13
+  type: deliver
+  load:
+  - 24
+  - 26
+  unload:
+  - 66
+  - 42
+  priority: normal
+- id: 14
+  type: transport
+  load:
+  - 32
+  - 30
+  unload:
+  - 63
+  - 44
+  priority: rush
+- id: 15
+  type: relocate
+  load:
+  - 40
+  - 28
+  unload:
+  - 58
+  - 48
+  priority: normal
+- id: 16
+  type: deliver
+  load:
+  - 48
+  - 32
+  unload:
+  - 54
+  - 50
+  priority: rush
+- id: 17
+  type: transport
+  load:
+  - 56
+  - 30
+  unload:
+  - 50
+  - 52
+  priority: normal
+- id: 18
+  type: relocate
+  load:
+  - 64
+  - 28
+  unload:
+  - 47
+  - 46
+  priority: rush
+- id: 19
+  type: deliver
+  load:
+  - 10
+  - 40
+  unload:
+  - 40
+  - 44
+  priority: normal
+- id: 20
+  type: transport
+  load:
+  - 18
+  - 42
+  unload:
+  - 36
+  - 40
+  priority: rush
+- id: 21
+  type: relocate
+  load:
+  - 26
+  - 44
+  unload:
+  - 32
+  - 36
+  priority: normal
+- id: 22
+  type: deliver
+  load:
+  - 34
+  - 38
+  unload:
+  - 26
+  - 30
+  priority: rush
+- id: 23
+  type: transport
+  load:
+  - 42
+  - 42
+  unload:
+  - 24
+  - 28
+  priority: normal
+- id: 24
+  type: relocate
+  load:
+  - 50
+  - 44
+  unload:
+  - 20
+  - 24
+  priority: rush
+- id: 25
+  type: deliver
+  load:
+  - 58
+  - 40
+  unload:
+  - 16
+  - 20
+  priority: normal
+- id: 26
+  type: transport
+  load:
+  - 66
+  - 36
+  unload:
+  - 10
+  - 14
+  priority: rush
+- id: 27
+  type: relocate
+  load:
+  - 10
+  - 50
+  unload:
+  - 8
+  - 12
+  priority: normal
+- id: 28
+  type: deliver
+  load:
+  - 24
+  - 54
+  unload:
+  - 6
+  - 18
+  priority: rush
+- id: 29
+  type: transport
+  load:
+  - 36
+  - 50
+  unload:
+  - 10
+  - 24
+  priority: normal
+- id: 30
+  type: relocate
+  load:
+  - 48
+  - 52
+  unload:
+  - 15
+  - 26
+  priority: rush

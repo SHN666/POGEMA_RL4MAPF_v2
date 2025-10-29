@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EpisodeMetrics",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episode",
+    "seed",
+    "agent_id",
+    "total_energy",
+    "energy_target",
+    "reward_sum",
+    "collisions",
+    "wait_time",
+    "stops",
+    "ram_reserve_rate",
+    "ram_queue_avg",
+    "congestion_index",
+    "epsilon",
+    "mmp_penalty",
+    "timestamp"
+  ],
+  "properties": {
+    "episode": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "agent_id": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "total_energy": {
+      "type": "number",
+      "minimum": 0
+    },
+    "energy_target": {
+      "type": "number",
+      "minimum": 0
+    },
+    "reward_sum": {
+      "type": "number"
+    },
+    "collisions": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "wait_time": {
+      "type": "number",
+      "minimum": 0
+    },
+    "stops": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "ram_reserve_rate": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "ram_queue_avg": {
+      "type": "number",
+      "minimum": 0
+    },
+    "congestion_index": {
+      "type": "number",
+      "minimum": 0
+    },
+    "epsilon": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "mmp_penalty": {
+      "type": "number"
+    },
+    "residual_error": {
+      "type": "number"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
+    "experiment": {
+      "type": "string"
+    },

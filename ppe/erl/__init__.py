@@ -1,0 +1,1 @@
+"""Energy residual learning package."""
