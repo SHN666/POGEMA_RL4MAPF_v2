@@ -1,0 +1,48 @@
+# POGEMA RL4MAPF 服务器部署依赖文件
+# 只包含核心运行时依赖，移除了开发工具
+
+# 核心深度学习框架
+torch==2.2.1
+torchvision==0.17.1
+torchaudio==2.2.1
+
+# 数值计算
+numpy==1.26.4
+scipy==1.11.4
+
+# 数据处理
+pandas==2.1.4
+
+# 网络和图算法
+networkx==3.2.1
+
+# 可视化
+matplotlib==3.8.4
+seaborn==0.13.2
+imageio==2.34.0
+
+# 进度条和CLI工具
+tqdm==4.66.2
+rich==13.7.1
+typer==0.12.3
+
+# 配置文件处理
+pyyaml==6.0.1
+
+# 强化学习相关
+# gymnasium>=0.29.0  # 如果需要
+# pettingzoo>=1.24.0  # 如果需要
+# stable-baselines3>=2.2.0  # 如果需要
+
+# 可选：Jupyter支持 (如需要交互式分析)
+# jupyter>=1.0.0
+# notebook>=7.0.0
+# ipykernel>=6.0.0
+
+# 可选：高性能计算 (如需要)
+# numba>=0.58.0
+# cupy>=12.0.0  # GPU加速 (如果支持)
+
+# 可选：高级可视化 (如需要)
+# plotly>=5.17.0
+# dash>=2.14.0

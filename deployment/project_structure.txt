@@ -1,0 +1,89 @@
+# 服务器部署项目结构
+
+## 推荐的项目结构 (轻量化版本)
+
+```
+POGEMA_RL4MAPF_v2/
+├── 📁 core/                           # 核心代码 (必选)
+│   ├── __init__.py
+│   ├── agents/                        # 智能体实现
+│   │   ├── __init__.py
+│   │   ├── maddpg/
+│   │   └── q_learning/
+│   ├── env/                           # 环境实现
+│   │   ├── __init__.py
+│   │   ├── core.py
+│   │   ├── energy.py
+│   │   ├── entities.py
+│   │   ├── reward.py
+│   │   ├── planners/
+│   │   └── wrappers/
+│   └── ppe/                           # PPE模块
+│       ├── __init__.py
+│       ├── context.py
+│       ├── ram/
+│       ├── caes/
+│       ├── erl/
+│       └── mmp/
+│
+├── 📁 scripts/                        # 执行脚本 (必选)
+│   ├── train.py                       # 训练脚本
+│   ├── eval.py                        # 评估脚本
+│   ├── reproduce.py                   # 实验复现脚本
+│   └── run_experiment.py              # 实验运行脚本
+│
+├── 📁 configs/                        # 配置文件 (必选)
+│   ├── baseline_maddpg.yaml
+│   ├── eval.yaml
+│   ├── experiments_simple.yaml
+│   └── experiments.yaml
+│
+├── 📁 maps/                          # 地图文件 (必选)
+│   ├── base_30.yaml
+│   ├── base_82x66.yaml
+│   └── complex_100x80.yaml
+│
+├── 📁 tasks/                          # 任务定义 (必选)
+│   └── base_30.yaml
+│
+├── 📁 results/                        # 结果输出 (运行时创建)
+│   └── [实验名称]/
+│
+├── 📁 analysis/                       # 分析工具 (可选)
+│   └── tools/
+│       ├── detailed_comparison_analysis.py
+│       └── README.md
+│
+├── 📁 report/                         # 分析报告 (运行时创建)
+│
+├── 📁 requirements/                   # 依赖文件 (必选)
+│   └── requirements.txt
+│
+├── 📁 docs/                          # 文档 (可选)
+│   ├── README.md
+│   └── SERVER_DEPLOYMENT.md
+│
+├── 📄 setup.py                       # 安装脚本 (可选)
+├── 📄 run.sh                         # 快速启动脚本 (可选)
+└── 📄 .gitignore                     # Git忽略文件
+```
+
+## 文件大小优化建议
+
+### 可以删除的文件/目录:
+- `results/` 中的实验数据 (~500MB) - 重新运行即可生成
+- `renders/` - 渲染文件
+- `tmp/` - 临时文件
+- `learning_plan/` - 学习计划文档
+- `analysis/detailed_bundles_analysis.py` - 旧版分析工具
+- 根目录的 `*.md` 文档文件 (移到 `docs/` 目录)
+
+### 可以压缩的文件:
+- 地图文件 `maps/`
+- 任务定义文件 `tasks/`
+
+### 保留的核心文件:
+- 所有 Python 代码文件
+- 配置文件
+- 依赖文件
+- 核心文档

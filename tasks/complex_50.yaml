@@ -1,0 +1,463 @@
+tasks:
+- id: 1
+  type: deliver
+  load:
+  - 3
+  - 3
+  unload:
+  - 98
+  - 3
+  priority: rush
+- id: 2
+  type: transport
+  load:
+  - 13
+  - 31
+  unload:
+  - 83
+  - 45
+  priority: normal
+- id: 3
+  type: relocate
+  load:
+  - 8
+  - 77
+  unload:
+  - 93
+  - 59
+  priority: rush
+- id: 4
+  type: deliver
+  load:
+  - 28
+  - 52
+  unload:
+  - 68
+  - 24
+  priority: normal
+- id: 5
+  type: transport
+  load:
+  - 38
+  - 66
+  unload:
+  - 58
+  - 9
+  priority: rush
+- id: 6
+  type: relocate
+  load:
+  - 53
+  - 3
+  unload:
+  - 48
+  - 75
+  priority: normal
+- id: 7
+  type: deliver
+  load:
+  - 63
+  - 17
+  unload:
+  - 43
+  - 72
+  priority: rush
+- id: 8
+  type: transport
+  load:
+  - 78
+  - 38
+  unload:
+  - 18
+  - 38
+  priority: normal
+- id: 9
+  type: relocate
+  load:
+  - 88
+  - 52
+  unload:
+  - 18
+  - 77
+  priority: rush
+- id: 10
+  type: deliver
+  load:
+  - 98
+  - 72
+  unload:
+  - 3
+  - 17
+  priority: normal
+- id: 11
+  type: transport
+  load:
+  - 3
+  - 3
+  unload:
+  - 98
+  - 3
+  priority: rush
+- id: 12
+  type: relocate
+  load:
+  - 13
+  - 31
+  unload:
+  - 83
+  - 45
+  priority: normal
+- id: 13
+  type: deliver
+  load:
+  - 8
+  - 77
+  unload:
+  - 93
+  - 59
+  priority: rush
+- id: 14
+  type: transport
+  load:
+  - 28
+  - 52
+  unload:
+  - 68
+  - 24
+  priority: normal
+- id: 15
+  type: relocate
+  load:
+  - 38
+  - 66
+  unload:
+  - 58
+  - 9
+  priority: rush
+- id: 16
+  type: deliver
+  load:
+  - 53
+  - 3
+  unload:
+  - 48
+  - 75
+  priority: normal
+- id: 17
+  type: transport
+  load:
+  - 63
+  - 17
+  unload:
+  - 43
+  - 72
+  priority: rush
+- id: 18
+  type: relocate
+  load:
+  - 78
+  - 38
+  unload:
+  - 18
+  - 38
+  priority: normal
+- id: 19
+  type: deliver
+  load:
+  - 88
+  - 52
+  unload:
+  - 18
+  - 77
+  priority: rush
+- id: 20
+  type: transport
+  load:
+  - 98
+  - 72
+  unload:
+  - 3
+  - 17
+  priority: normal
+- id: 21
+  type: relocate
+  load:
+  - 3
+  - 3
+  unload:
+  - 98
+  - 3
+  priority: rush
+- id: 22
+  type: deliver
+  load:
+  - 13
+  - 31
+  unload:
+  - 83
+  - 45
+  priority: normal
+- id: 23
+  type: transport
+  load:
+  - 8
+  - 77
+  unload:
+  - 93
+  - 59
+  priority: rush
+- id: 24
+  type: relocate
+  load:
+  - 28
+  - 52
+  unload:
+  - 68
+  - 24
+  priority: normal
+- id: 25
+  type: deliver
+  load:
+  - 38
+  - 66
+  unload:
+  - 58
+  - 9
+  priority: rush
+- id: 26
+  type: transport
+  load:
+  - 53
+  - 3
+  unload:
+  - 48
+  - 75
+  priority: normal
+- id: 27
+  type: relocate
+  load:
+  - 63
+  - 17
+  unload:
+  - 43
+  - 72
+  priority: rush
+- id: 28
+  type: deliver
+  load:
+  - 78
+  - 38
+  unload:
+  - 18
+  - 38
+  priority: normal
+- id: 29
+  type: transport
+  load:
+  - 88
+  - 52
+  unload:
+  - 18
+  - 77
+  priority: rush
+- id: 30
+  type: relocate
+  load:
+  - 98
+  - 72
+  unload:
+  - 3
+  - 17
+  priority: normal
+- id: 31
+  type: deliver
+  load:
+  - 3
+  - 3
+  unload:
+  - 98
+  - 3
+  priority: rush
+- id: 32
+  type: transport
+  load:
+  - 13
+  - 31
+  unload:
+  - 83
+  - 45
+  priority: normal
+- id: 33
+  type: relocate
+  load:
+  - 8
+  - 77
+  unload:
+  - 93
+  - 59
+  priority: rush
+- id: 34
+  type: deliver
+  load:
+  - 28
+  - 52
+  unload:
+  - 68
+  - 24
+  priority: normal
+- id: 35
+  type: transport
+  load:
+  - 38
+  - 66
+  unload:
+  - 58
+  - 9
+  priority: rush
+- id: 36
+  type: relocate
+  load:
+  - 53
+  - 3
+  unload:
+  - 48
+  - 75
+  priority: normal
+- id: 37
+  type: deliver
+  load:
+  - 63
+  - 17
+  unload:
+  - 43
+  - 72
+  priority: rush
+- id: 38
+  type: transport
+  load:
+  - 78
+  - 38
+  unload:
+  - 18
+  - 38
+  priority: normal
+- id: 39
+  type: relocate
+  load:
+  - 88
+  - 52
+  unload:
+  - 18
+  - 77
+  priority: rush
+- id: 40
+  type: deliver
+  load:
+  - 98
+  - 72
+  unload:
+  - 3
+  - 17
+  priority: normal
+- id: 41
+  type: transport
+  load:
+  - 3
+  - 3
+  unload:
+  - 98
+  - 3
+  priority: rush
+- id: 42
+  type: relocate
+  load:
+  - 13
+  - 31
+  unload:
+  - 83
+  - 45
+  priority: normal
+- id: 43
+  type: deliver
+  load:
+  - 8
+  - 77
+  unload:
+  - 93
+  - 59
+  priority: rush
+- id: 44
+  type: transport
+  load:
+  - 28
+  - 52
+  unload:
+  - 68
+  - 24
+  priority: normal
+- id: 45
+  type: relocate
+  load:
+  - 38
+  - 66
+  unload:
+  - 58
+  - 9
+  priority: rush
+- id: 46
+  type: deliver
+  load:
+  - 53
+  - 3
+  unload:
+  - 48
+  - 75
+  priority: normal
+- id: 47
+  type: transport
+  load:
+  - 63
+  - 17
+  unload:
+  - 43
+  - 72
+  priority: rush
+- id: 48
+  type: relocate
+  load:
+  - 78
+  - 38
+  unload:
+  - 18
+  - 38
+  priority: normal
+- id: 49
+  type: deliver
+  load:
+  - 88
+  - 52
+  unload:
+  - 18
+  - 77
+  priority: rush
+- id: 50
+  type: transport
+  load:
+  - 98
+  - 72
+  unload:
+  - 3
+  - 17
+  priority: normal
+metadata:
+  description: 50 tasks with coordinates dispersed across the 100x80 map, avoiding
+    all obstacles.
+  total_tasks: 50
+  task_types:
+    deliver: 17
+    transport: 17
+    relocate: 16
+  priorities:
+    rush: 25
+    normal: 25
+  coordinate_strategy: Dispersed across all walkable aisles and open areas.

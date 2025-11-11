@@ -1,0 +1,103 @@
+experiments:
+  # 1. 基线实验（无PPE模块）
+  # 纯净基线实验（用于对比验证）
+  - name: pure_baseline_no_modules
+    description: "纯净基线实验 - 完全无任何PPE模块，用于对比验证"
+    enable: []
+    disable: [RAM, CAES, ERL, MMP]  # 明确禁用所有模块
+    seeds: [0, 1]  # 减少到2个种子以加快实验
+
+  # 2. 单模块实验
+  - name: ram_single
+    description: "RAM模块单独实验"
+    enable: [RAM]
+    disable: []
+    seeds: [0, 1]
+
+  - name: caes_single
+    description: "CAES模块单独实验"
+    enable: [CAES]
+    disable: []
+    seeds: [0, 1]
+
+  - name: erl_single
+    description: "ERL模块单独实验"
+    enable: [ERL]
+    disable: []
+    seeds: [0, 1]
+
+  - name: mmp_single
+    description: "MMP模块单独实验"
+    enable: [MMP]
+    disable: []
+    seeds: [0, 1]
+
+  # 3. 双模块组合实验
+  - name: ram_caes_combo
+    description: "RAM + CAES 双模块组合"
+    enable: [RAM, CAES]
+    disable: []
+    seeds: [0, 1]
+
+  - name: ram_erl_combo
+    description: "RAM + ERL 双模块组合"
+    enable: [RAM, ERL]
+    disable: []
+    seeds: [0, 1]
+
+  - name: ram_mmp_combo
+    description: "RAM + MMP 双模块组合"
+    enable: [RAM, MMP]
+    disable: []
+    seeds: [0, 1]
+
+  - name: caes_erl_combo
+    description: "CAES + ERL 双模块组合"
+    enable: [CAES, ERL]
+    disable: []
+    seeds: [0, 1]
+
+  - name: caes_mmp_combo
+    description: "CAES + MMP 双模块组合"
+    enable: [CAES, MMP]
+    disable: []
+    seeds: [0, 1]
+
+  - name: erl_mmp_combo
+    description: "ERL + MMP 双模块组合"
+    enable: [ERL, MMP]
+    disable: []
+    seeds: [0, 1]
+
+  # 三模块组合实验（扩展）
+  - name: ram_caes_erl_triple
+    description: "RAM + CAES + ERL 三模块组合"
+    enable: [RAM, CAES, ERL]
+    disable: []
+    seeds: [0, 1]
+
+  - name: ram_caes_mmp_triple
+    description: "RAM + CAES + MMP 三模块组合"
+    enable: [RAM, CAES, MMP]
+    disable: []
+    seeds: [0, 1]
+
+  - name: ram_erl_mmp_triple
+    description: "RAM + ERL + MMP 三模块组合"
+    enable: [RAM, ERL, MMP]
+    disable: []
+    seeds: [0, 1]
+
+  - name: caes_erl_mmp_triple
+    description: "CAES + ERL + MMP 三模块组合"
+    enable: [CAES, ERL, MMP]
+    disable: []
+    seeds: [0, 1]
+
+  # 4. 全模块实验
+  - name: all_modules_complete
+    description: "全部四个PPE模块组合实验"
+    enable: [RAM, CAES, ERL, MMP]
+    disable: []
+    seeds: [0, 1]
+base_config: configs/baseline_maddpg.yaml

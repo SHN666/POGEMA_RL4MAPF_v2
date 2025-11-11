@@ -1,0 +1,19 @@
+{
+  "timestamp": "2025-11-04T09:22:29.526086Z",
+  "map_path": "maps\\base_82x66.yaml",
+  "tasks_path": "tasks\\base_30.yaml",
+  "map": {
+    "valid": true,
+    "errors": [],
+    "dimensions": {
+      "width": 82,
+      "height": 66
+    },
+    "obstacles": 600
+  },
+  "tasks": {
+    "valid": true,
+    "errors": [],
+    "count": 30
+  }
+}

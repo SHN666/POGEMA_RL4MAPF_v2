@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(set:*)",
+      "Bash(del:*)",
+      "Bash(pip install:*)",
+      "Bash(pip uninstall:*)",
+      "Bash(conda install:*)",
+      "Bash(nvidia-smi:*)",
+      "Bash(curl:*)",
+      "Bash(conda create:*)",
+      "Bash(conda activate:*)",
+      "Bash(conda list:*)",
+      "Bash(conda uninstall:*)",
+      "Bash(awk:*)",
+      "Bash(rm:*)",
+      "Bash($env:PYTHONPATH=\".\")",
+      "Bash(PYTHONPATH=. python:*)",
+      "Bash(dir:*)",
+      "Bash(tree:*)",
+      "Bash(find:*)",
+      "Bash(git checkout:*)",
+      "Bash(timeout:*)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(powershell:*)",
+      "Bash(for:*)",
+      "Bash(do echo \"=== $exp ===\")",
+      "Bash(ls:*)",
+      "Bash(done:*)",
+      "Bash(chmod:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
